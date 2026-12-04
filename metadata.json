@@ -1,0 +1,6 @@
+{
+  "name": "ArchMind AI",
+  "description": "AI-powered construction material estimation and structural intelligence platform combining 3D STL geometry analysis, ML cement and steel forecasting, masonry optimization, and SHAP explainability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

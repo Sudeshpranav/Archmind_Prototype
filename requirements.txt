@@ -1,0 +1,7 @@
+# Runtime versions matched to the supplied model metadata.
+numpy>=1.26,<3
+pandas>=2.2,<3
+scikit-learn==1.6.1
+xgboost>=3.2,<3.3
+joblib>=1.4,<2
+trimesh>=4.5,<5
